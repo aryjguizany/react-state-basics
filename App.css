@@ -1,0 +1,107 @@
+/* Body & Font */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App container */
+.App {
+  text-align: center;
+  padding: 50px;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Title */
+.title {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Toggle Button */
+.toggle-btn {
+  padding: 12px 30px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  border: none;
+  background: #ff6b6b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s all;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-btn:hover {
+  background: #ff4757;
+  transform: scale(1.05);
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 40px 30px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.profile-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Image */
+.profile-img {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  margin-bottom: 20px;
+  border: 4px solid #ff6b6b;
+  transition: transform 0.3s;
+}
+
+.profile-img:hover {
+  transform: scale(1.1);
+}
+
+/* Profile Text */
+.profile-name {
+  color: #333;
+  margin: 8px 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.profile-profession {
+  color: #555;
+  margin: 5px 0 15px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.profile-bio {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Timer */
+.timer {
+  margin-top: 50px;
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
